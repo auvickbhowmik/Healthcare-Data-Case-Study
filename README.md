@@ -2,7 +2,6 @@
 
 SQL + Retool dashboard for identifying and analyzing **missing patient encounters** between EHR and imported systems.
 
----
 
 ## Overview
 
@@ -11,7 +10,6 @@ Healthcare organizations often face **data discrepancies** between multiple syst
 * Uses SQL queries to find **missing or mismatched patient encounters**.
 * Provides a **Retool dashboard** to explore results interactively.
 
----
 
 ## Features
 
@@ -19,7 +17,6 @@ Healthcare organizations often face **data discrepancies** between multiple syst
 * Highlight mismatches or duplicates.
 * Explore results by date, patient, or department via dashboard.
 
----
 
 ## Tools
 
@@ -27,7 +24,6 @@ Healthcare organizations often face **data discrepancies** between multiple syst
 * **Retool** (for dashboard)
 * Sample data & outputs included
 
----
 
 ## Usage
 
@@ -41,7 +37,6 @@ Healthcare organizations often face **data discrepancies** between multiple syst
 3. Run SQL scripts from `sql_queries/`.
 4. (Optional) Connect to **Retool** and build dashboard with provided queries.
 
----
 
 ## Repo Structure
 
@@ -52,7 +47,6 @@ sql_queries/    -> core SQL scripts
 HDA-Screenshot.png -> dashboard example
 ```
 
----
 
 ## Contact
 
